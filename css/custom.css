@@ -1,0 +1,66 @@
+
+/* ==================================
+   CUSTOM CSS SIG KRIMINALITAS
+================================== */
+
+/* Tampilan umum */
+body {
+    background-color: #f5f6fa;
+}
+
+/* Judul halaman */
+h1 {
+    font-weight: 600;
+    color: #263445;
+}
+
+/* Kartu */
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+/* Header kartu */
+.card-header {
+    font-weight: 600;
+    background-color: #ffffff;
+}
+
+/* Area sementara untuk peta */
+.map-placeholder {
+    width: 100%;
+    min-height: 450px;
+    background-color: #eef2f7;
+    border: 2px dashed #b8c4d3;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #64748b;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Area sementara untuk grafik */
+.chart-placeholder {
+    width: 100%;
+    min-height: 250px;
+    background-color: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #64748b;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #e5e7eb;
+}
